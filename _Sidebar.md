@@ -6,6 +6,7 @@
   - [Discussion Forum](https://groups.google.com/forum/#!forum/angular-flex-layout)
 
 - Documentation
+  - [Standalone Directives](https://github.com/ngbracket/ngx-layout/wiki/Standalone-Directives-in-ngx‐layout:-A-Quick-Reference)
   - [Static API](https://github.com/ngbracket/ngx-layout/wiki/Declarative-API-Overview)
   - [Responsive API](https://github.com/ngbracket/ngx-layout/wiki/Responsive-API)
   - [API Documentation](https://github.com/ngbracket/ngx-layout/wiki/API-Documentation)
